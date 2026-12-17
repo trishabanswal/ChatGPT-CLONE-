@@ -4,13 +4,17 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tailwind" : "npx tailwindcss -i ./static/input.css -o ./static/css/main.css --watch"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "tailwindcss": "^4.3.5"
+    "@tailwindcss/vite": "^4.3.5"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
   }
 }
